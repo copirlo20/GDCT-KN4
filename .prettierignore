@@ -1,0 +1,9 @@
+node_modules
+dist
+assets
+src/generated
+
+package-lock.json
+
+# Tài liệu viết tay: Prettier giãn bảng Markdown rất rộng, khó đọc khi xem file thô.
+*.md

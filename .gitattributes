@@ -1,0 +1,12 @@
+# Lưu mọi file chữ với LF (Prettier mặc định endOfLine: lf), kể cả khi làm việc trên Windows.
+* text=auto eol=lf
+
+# File nhị phân: không đổi xuống dòng, không diff.
+*.db binary
+*.mp3 binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.ttf binary
+*.otf binary
+*.apk binary

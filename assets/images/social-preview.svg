@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <!-- Background gradient: deep navy ocean -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A1628"/>
+      <stop offset="60%" stop-color="#0E2347"/>
+      <stop offset="100%" stop-color="#1556B8"/>
+    </linearGradient>
+
+    <!-- Accent glow behind icon -->
+    <radialGradient id="iconGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E6FD9" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#1556B8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Badge fill -->
+    <linearGradient id="badgeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1556B8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1E6FD9" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Shimmer wave on the bottom -->
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E6FD9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1E6FD9" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Clip for rounded rectangle on icon -->
+    <clipPath id="iconClip">
+      <rect x="0" y="0" width="140" height="140" rx="32" ry="32"/>
+    </clipPath>
+  </defs>
+
+  <!-- ═══════════════════════════════════════════════════════
+       BACKGROUND
+  ═══════════════════════════════════════════════════════ -->
+  <rect width="1280" height="640" fill="url(#bgGrad)"/>
+
+  <!-- Subtle grid lines -->
+  <g opacity="0.04" stroke="#FFFFFF" stroke-width="1">
+    <line x1="0" y1="128" x2="1280" y2="128"/>
+    <line x1="0" y1="256" x2="1280" y2="256"/>
+    <line x1="0" y1="384" x2="1280" y2="384"/>
+    <line x1="0" y1="512" x2="1280" y2="512"/>
+    <line x1="256" y1="0" x2="256" y2="640"/>
+    <line x1="512" y1="0" x2="512" y2="640"/>
+    <line x1="768" y1="0" x2="768" y2="640"/>
+    <line x1="1024" y1="0" x2="1024" y2="640"/>
+  </g>
+
+  <!-- Wave decoration bottom-right -->
+  <ellipse cx="1150" cy="580" rx="380" ry="180" fill="url(#waveGrad)"/>
+  <ellipse cx="1200" cy="620" rx="280" ry="120" fill="#1E6FD9" fill-opacity="0.08"/>
+
+  <!-- Decorative circles top-right -->
+  <circle cx="1180" cy="80" r="200" fill="none" stroke="#1E6FD9" stroke-width="1" opacity="0.12"/>
+  <circle cx="1180" cy="80" r="140" fill="none" stroke="#1E6FD9" stroke-width="1" opacity="0.10"/>
+  <circle cx="1180" cy="80" r="80"  fill="none" stroke="#1E6FD9" stroke-width="1" opacity="0.08"/>
+
+  <!-- ═══════════════════════════════════════════════════════
+       LEFT PANEL: APP ICON + TITLE
+  ═══════════════════════════════════════════════════════ -->
+
+  <!-- Icon glow halo -->
+  <circle cx="200" cy="200" r="140" fill="url(#iconGlow)"/>
+
+  <!-- App icon placeholder (rounded square, navy gradient) -->
+  <g transform="translate(130, 130)">
+    <rect width="140" height="140" rx="32" ry="32" fill="#1556B8"/>
+    <rect width="140" height="140" rx="32" ry="32" fill="url(#badgeGrad)" opacity="0.6"/>
+    <!-- Anchor icon inside -->
+    <g transform="translate(70,70)" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <!-- anchor shape -->
+      <circle cx="0" cy="-28" r="10" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+      <line x1="0" y1="-18" x2="0" y2="36"/>
+      <path d="M -28 0 Q -38 32 0 36 Q 38 32 28 0"/>
+      <line x1="-36" y1="0" x2="36" y2="0"/>
+    </g>
+    <!-- Star top-right corner -->
+    <text x="118" y="28" font-size="20" text-anchor="middle" fill="#FFD700">★</text>
+  </g>
+
+  <!-- App name -->
+  <text x="130" y="314"
+        font-family="'Segoe UI', 'Inter', 'Arial', sans-serif"
+        font-size="52" font-weight="800" letter-spacing="-1"
+        fill="#FFFFFF">GDCT KN4</text>
+
+  <!-- Tagline -->
+  <text x="130" y="358"
+        font-family="'Segoe UI', 'Inter', 'Arial', sans-serif"
+        font-size="22" font-weight="400"
+        fill="#93B8E8">Ứng dụng di động</text>
+  <text x="130" y="386"
+        font-family="'Segoe UI', 'Inter', 'Arial', sans-serif"
+        font-size="22" font-weight="400"
+        fill="#93B8E8">Chi đội Kiểm ngư số 4</text>
+
+  <!-- Divider line -->
+  <line x1="130" y1="412" x2="560" y2="412" stroke="#1E6FD9" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Tech badges row -->
+  <!-- Expo badge -->
+  <rect x="130" y="428" width="130" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="195" y="451" font-family="'Segoe UI','Arial',sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#B0D0F8">Expo SDK 58</text>
+
+  <!-- React Native badge -->
+  <rect x="272" y="428" width="150" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="347" y="451" font-family="'Segoe UI','Arial',sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#B0D0F8">React Native</text>
+
+  <!-- TypeScript badge -->
+  <rect x="434" y="428" width="130" height="34" rx="8" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="499" y="451" font-family="'Segoe UI','Arial',sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#B0D0F8">TypeScript</text>
+
+  <!-- Version pill -->
+  <rect x="130" y="474" width="88" height="28" rx="14" fill="#1556B8"/>
+  <text x="174" y="493" font-family="'Segoe UI','Arial',sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#FFFFFF">v 1.0</text>
+
+  <!-- Offline pill -->
+  <rect x="230" y="474" width="100" height="28" rx="14" fill="#15803d" fill-opacity="0.9"/>
+  <text x="280" y="493" font-family="'Segoe UI','Arial',sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#FFFFFF">● Offline</text>
+
+  <!-- ═══════════════════════════════════════════════════════
+       RIGHT PANEL: FEATURE LIST
+  ═══════════════════════════════════════════════════════ -->
+
+  <!-- Vertical separator -->
+  <line x1="640" y1="80" x2="640" y2="560" stroke="#1E6FD9" stroke-width="1" opacity="0.3"/>
+
+  <!-- Feature heading -->
+  <text x="680" y="130"
+        font-family="'Segoe UI','Inter','Arial',sans-serif"
+        font-size="17" font-weight="700" letter-spacing="3"
+        fill="#5B9BD5" text-anchor="start">TÍNH NĂNG CHÍNH</text>
+
+  <!-- Feature items -->
+  <!-- Feature 1 -->
+  <text x="680" y="190" font-size="26" fill="#93B8E8">📖</text>
+  <text x="722" y="186" font-family="'Segoe UI','Arial',sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Đọc văn bản</text>
+  <text x="722" y="208" font-family="'Segoe UI','Arial',sans-serif" font-size="15" fill="#6E99CC">Quy tắc ứng xử chung · QĐ 2775/QĐ-BQP · Tủ sách pháp luật</text>
+
+  <!-- Feature 2 -->
+  <text x="680" y="258" font-size="26" fill="#93B8E8">🎵</text>
+  <text x="722" y="254" font-family="'Segoe UI','Arial',sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">15 bài hát quy định</text>
+  <text x="722" y="276" font-family="'Segoe UI','Arial',sans-serif" font-size="15" fill="#6E99CC">Lời bài hát · nhạc phát offline · thanh phát nổi</text>
+
+  <!-- Feature 3 -->
+  <text x="680" y="326" font-size="26" fill="#93B8E8">🔍</text>
+  <text x="722" y="322" font-family="'Segoe UI','Arial',sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Tìm kiếm toàn văn</text>
+  <text x="722" y="344" font-family="'Segoe UI','Arial',sans-serif" font-size="15" fill="#6E99CC">Gõ không dấu vẫn tìm được · tô sáng từ khóa (FTS5)</text>
+
+  <!-- Feature 4 -->
+  <text x="680" y="394" font-size="26" fill="#93B8E8">🔖</text>
+  <text x="722" y="390" font-family="'Segoe UI','Arial',sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Tiện ích đọc</text>
+  <text x="722" y="412" font-family="'Segoe UI','Arial',sans-serif" font-size="15" fill="#6E99CC">Đánh dấu · 5 mức cỡ chữ · sáng/tối · chia sẻ</text>
+
+  <!-- Feature 5 -->
+  <text x="680" y="462" font-size="26" fill="#93B8E8">🔒</text>
+  <text x="722" y="458" font-family="'Segoe UI','Arial',sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Hoàn toàn riêng tư</text>
+  <text x="722" y="480" font-family="'Segoe UI','Arial',sans-serif" font-size="15" fill="#6E99CC">Chạy offline · không thu thập dữ liệu · không gọi mạng</text>
+
+  <!-- Bottom separator -->
+  <line x1="680" y1="510" x2="1200" y2="510" stroke="#1E6FD9" stroke-width="1" opacity="0.3"/>
+
+  <!-- Platform pills bottom right -->
+  <rect x="680" y="528" width="130" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="745" y="548" font-family="'Segoe UI','Arial',sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#93B8E8">Android · iOS</text>
+
+  <rect x="824" y="528" width="140" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="894" y="548" font-family="'Segoe UI','Arial',sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#93B8E8">360 dp → tablet</text>
+
+  <rect x="978" y="528" width="130" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="1043" y="548" font-family="'Segoe UI','Arial',sans-serif" font-size="14" font-weight="600" text-anchor="middle" fill="#93B8E8">SQLite FTS5</text>
+
+  <!-- ═══════════════════════════════════════════════════════
+       BOTTOM LEFT: REPO SLUG
+  ═══════════════════════════════════════════════════════ -->
+  <text x="130" y="596"
+        font-family="'Consolas','Courier New',monospace"
+        font-size="15" fill="#3A6999" letter-spacing="0.5">github.com/copirlo20 / gdct-kn4</text>
+</svg>
